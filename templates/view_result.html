@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>changeset_log</title>
+    <!-- Bootstrap core CSS -->
+    <link href="/static/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <!-- Custom styles for this template -->
+</head>
+<body>
+<div class="container-fluid">
+    <div class="row-fluid">
+        <div class="span12">
+            <div class="page-header">
+                <h1>
+                    测试页面 <small>查看结果页</small>
+                </h1>
+            </div>
+        </div>
+    </div>
+    {% for res in all_res %}
+        {{ res.change_set }}<br>
+        {{ res.c_log }}<br>
+        ————————————————————————————————————
+        <br>
+    {% endfor %}
+    <div class="row-fluid">
+        <div class="span12">
+            <table class="table table-striped">
+                <thead>
+                <tr>
+                    <th width="10%">
+                        任务id
+                    </th>
+                    <th width="15%">
+                        fileKey
+                    </th>
+                    <th width="10%">
+                        documentId
+                    </th>
+                    <th width="10%">
+                        userId
+                    </th>
+                    <th width="10%">
+                        layerID
+                    </th>
+                    <th width="15%">
+                        startTime
+                    </th>
+                    <th width="15%">
+                        endTime
+                    </th>
+                     <th width="10%">
+                         状态
+                    </th>
+                     <th width="10%">
+                        操作
+                    </th>
+                </tr>
+                </thead>
+                <tbody>
+                {% for task in tasks %}
+                    <tr>
+                        <td>{{ task.id }}</td>
+                        <td>{{ task.fileKey }}</td>
+                        <td>{{ task.documentID }}</td>
+                        <td>{{ task.userId }}</td>
+                        <td>{{ task.layerId }}</td>
+                        <td>{{ task.startTime }}</td>
+                        <td>{{ task.endTime }}</td>
+                        <td>{{ task.get_task_status_display }}</td>
+                        <td><a href="">查看</a></td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+<!-- Bootstrap core JavaScript
+================================================== -->
+<!-- Placed at the end of the document so the pages load faster -->
+<script src="/static/bootstrap/js/jquery.min.js"></script>
+<script src="/static/bootstrap/js/bootstrap.min.js"></script>
+<script type="text/javascript">
+    function get_res() {
+        var fileKey = $('#fileKey').val().trim()
+
+        $.ajax({
+            url: "/trouble_shoot/get_changeset_log_data/",
+            type: "GET",
+            data: {
+                "fileKey": fileKey,
+            },
+            success: function (data) {
+                if (data['code'] == 0) {
+                    console.log('提交完成');
+                    location.reload();
+                } else {
+                    console.log('提交失败');
+                }
+            }
+        });
+    }
+</script>
+</body>
+</html>

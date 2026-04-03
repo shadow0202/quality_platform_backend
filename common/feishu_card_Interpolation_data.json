@@ -1,0 +1,91 @@
+{
+  "action": {
+  },
+  "background_style": "default",
+  "columns": [
+    {
+      "elements": [
+        {
+          "content": "[${jira_key}](${jira_key_url})",
+          "tag": "markdown",
+          "text_align": "center"
+        }
+      ],
+      "tag": "column",
+      "vertical_align": "center",
+      "weight": 1,
+      "width": "weighted"
+    },
+    {
+      "elements": [
+        {
+          "content": "${priority}",
+          "tag": "markdown",
+          "text_align": "center"
+        }
+      ],
+      "tag": "column",
+      "vertical_align": "center",
+      "weight": 1,
+      "width": "weighted"
+    },
+    {
+      "elements": [
+        {
+          "content": "${classification}",
+          "tag": "markdown",
+          "text_align": "center"
+        }
+      ],
+      "tag": "column",
+      "vertical_align": "center",
+      "weight": 1,
+      "width": "weighted"
+    },
+    {
+      "elements": [
+        {
+          "content": "<at id=${assigned}></at>",
+          "tag": "markdown",
+          "text_align": "center"
+        }
+      ],
+      "tag": "column",
+      "vertical_align": "center",
+      "weight": 1,
+      "width": "weighted"
+    },
+    {
+      "elements": [
+        {
+          "content": "${resolve}",
+          "tag": "markdown",
+          "text_align": "center"
+        }
+      ],
+      "tag": "column",
+      "vertical_align": "center",
+      "weight": 1,
+      "width": "weighted"
+    }
+  ],
+  "flex_mode": "none",
+  "tag": "column_set"
+},
+{
+"tag": "div",
+"text": {
+"content": "**title**: ${title}",
+"tag": "lark_md"
+}
+},
+{
+"tag": "div",
+"text": {
+"content": "**原因**: ${reason}",
+"tag": "lark_md"
+}
+},
+{
+"tag": "hr"
+}

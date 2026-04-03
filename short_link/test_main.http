@@ -1,0 +1,32 @@
+# Test your FastAPI endpoints
+
+# 创建短链接
+POST http://127.0.0.1:8000/create
+Content-Type: application/json
+
+{
+  "url": "https://www.baidu.com",
+  "short": "baidu"
+}
+
+###
+
+# 访问短链接
+GET http://127.0.0.1:8000/s/baidu
+
+###
+
+# 短链接列表
+GET http://127.0.0.1:8000/list?page=1&size=10
+Accept: application/json
+
+###
+
+# 删除短链接
+POST http://127.0.0.1:8000/remove
+Content-Type: application/json
+Accept: application/json
+
+{
+  "short": "baidu"
+}

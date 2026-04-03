@@ -1,0 +1,491 @@
+{
+  "elements": [
+    {
+      "content": "**1. 昨日新增**\n",
+      "tag": "markdown"
+    },
+    {
+      "background_style": "grey",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "**P0**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "center",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**P1**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "center",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**P2**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "center",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**P3**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "center",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**总数**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        }
+      ],
+      "flex_mode": "bisect",
+      "horizontal_spacing": "default",
+      "tag": "column_set"
+    },
+    {
+      "background_style": "default",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "[${P0_count_added}](${P0_url_added})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "[${P1_count_added}](${P1_url_added})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "[${P2_count_added}](${P2_url_added})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "[${P3_count_added}](${P3_url_added})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "[${totality_added}](${totality_url_added})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        }
+      ],
+      "flex_mode": "none",
+      "tag": "column_set"
+    },
+    {
+      "content": "1.1 问题详情",
+      "tag": "markdown"
+    },
+    {
+      "background_style": "grey",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "**Key**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**优先级**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**问题分类**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**经办人**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**解决结果**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        }
+      ],
+      "flex_mode": "none",
+      "tag": "column_set"
+    },
+    {"issues":"issues"},
+    {
+      "content": "**2. 存量 oncall 统计**",
+      "tag": "markdown"
+    },
+    {
+      "background_style": "grey",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "**P0**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**P1**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**P2**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**P3**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "tag": "column",
+          "width": "weighted",
+          "weight": 1,
+          "vertical_align": "center",
+          "elements": [
+            {
+              "tag": "markdown",
+              "content": "**总数**",
+              "text_align": "center"
+            }
+          ]
+        }
+      ],
+      "flex_mode": "none",
+      "tag": "column_set"
+    },
+    {
+      "background_style": "default",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "[${P0_count_retention}](${P0_url_retention})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "[${P1_count_retention}](${P1_url_retention})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "[${P2_count_retention}](${P2_url_retention})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "[${P3_count_retention}](${P3_url_retention})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "tag": "column",
+          "width": "weighted",
+          "weight": 1,
+          "vertical_align": "center",
+          "elements": [
+            {
+              "tag": "markdown",
+              "content": "[${totality_count_retention}](${totality_url_retention})",
+              "text_align": "center"
+            }
+          ]
+        }
+      ],
+      "flex_mode": "none",
+      "tag": "column_set"
+    },
+    {
+      "background_style": "grey",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "**待处理**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "**处理中**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        }
+      ],
+      "flex_mode": "none",
+      "tag": "column_set"
+    },
+    {
+      "background_style": "default",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "[${pending_count}](${pending_url})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        },
+        {
+          "elements": [
+            {
+              "content": "[${processed_count}](${processed_url})",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        }
+      ],
+      "flex_mode": "none",
+      "tag": "column_set"
+    },
+    {
+      "background_style": "grey",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "**经办JIRA工程统计**",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        }
+      ],
+      "flex_mode": "none",
+      "tag": "column_set"
+    },
+    {
+      "background_style": "default",
+      "columns": [
+        {
+          "elements": [
+            {
+              "content": "${distribution_of_project}",
+              "tag": "markdown",
+              "text_align": "center"
+            }
+          ],
+          "tag": "column",
+          "vertical_align": "top",
+          "weight": 1,
+          "width": "weighted"
+        }
+      ],
+      "flex_mode": "none",
+      "tag": "column_set"
+    }
+  ],
+  "header": {
+    "template": "indigo",
+    "title": {
+      "content": "用户反馈Oncall日报 - ${datetime}",
+      "tag": "plain_text"
+    }
+  }
+}
