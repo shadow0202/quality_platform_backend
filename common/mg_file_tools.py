@@ -21,9 +21,9 @@ class MGFIleTools:
         self.task_id = task_id
         self.task = Task.objects.get(id=task_id)
         if self.task.env == "0":
-            self.url = "https://mastergo.com/data/%s" % file_key
+            self.url = "xxxxxxxxxxxxxxxxxxxx" % file_key
         else:
-            self.url = "https://dev.mastergo.com/data/%s" % file_key
+            self.url = "xxxxxxxxxxxxxxxxxxxx" % file_key
 
         logpath = os.path.join(CELERY_LOGPATH, "fetch_layer_data")
         loggername = setup_logger(logpath)

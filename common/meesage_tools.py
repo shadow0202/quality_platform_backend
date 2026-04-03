@@ -18,9 +18,9 @@ class Message:
     def __init__(self, task_id):
         self.task = Task.objects.get(id=task_id)
         if self.task.env == "0":
-            self.base_url = "https://toolchain.mastergo.com/changeset/detail"
+            self.base_url = "xxxxxxxxxxxxxxxxxxx"
         else:
-            self.base_url = "https://toolchain-dev.mastergo.com/changeset/detail"
+            self.base_url = "xxxxxxxxxxxxxxxxxxx"
         logpath = os.path.join(CELERY_LOGPATH, "fetch_message")
         loggername = setup_logger(logpath)
         self.logger = logging.getLogger(loggername)

@@ -6,7 +6,7 @@
 |     | 线上服                        | 测试服                                     |
 |------|---------------------------|----------------------------------------|
 | 项目目录 | /QA/quality-platform-backend/prod | /QA/quality-platform-backend/dev |
-| 端口（nginx） | [8006](http://182.92.237.159:8006)  | [8009](http://182.92.237.159:8009) |
+| 端口（nginx） | [8006]()  | [8009]() |
 | 项目服务（uwsgi） | 8001  | 8002 |
 | 数据库 | eval_platform  | eval_platform_dev |
 | celery-redis 表号 | 1  | 2 |
@@ -74,17 +74,16 @@ nohup celery  -A quality-platform-backend flower > ./logs/celery_flower.log 2>&1
 - 查看任务详情
 - 生成测试报告
 - 测试数据管理
-- [接口文档](https://jwzg.feishu.cn/docx/GuoXdoBRooSYvbxd4JlcEMC1nbf?from=space_persnoal_filelist
-)
-- [使用说明](https://jwzg.feishu.cn/drive/folder/fldcnzyuXVgTidMcbTHwrnaLACW)
+- [接口文档]()
+- [使用说明]()
 
 ## 三、测试工具
 ### 3.1 短链接生成工具
-- [体验地址](https://qa.mastergo.com:3001/ie/tool/shortConnect)
+- [体验地址]()
 
 ### 3.2 Jira统计自动通知
-- [体验地址](https://qa.mastergo.com:3001/tool/rebot)
-- [接口文档](https://jwzg.feishu.cn/docx/KB3kdoY6rovhBmx8hgrcX2nYnRg)
+- [体验地址]()
+- [接口文档]()
 - 功能：
     - 创建项目通知，类型可选oncall和内测缺陷
     - 每天早上9点定时向webhook发送bug统计数据
@@ -99,8 +98,8 @@ nohup celery  -A quality-platform-backend flower > ./logs/celery_flower.log 2>&1
     ```
 
 ### 3.3 jira状态同步工具
-- [体验地址](https://qa.mastergo.com:3001/tools/jira)
-- [接口文档](https://jwzg.feishu.cn/docx/KB3kdoY6rovhBmx8hgrcX2nYnRg)
+- [体验地址]()
+- [接口文档]()
 - 功能：
     - 每日定时运行jira同步任务
     - 任务内容可视化
@@ -110,24 +109,24 @@ nohup celery  -A quality-platform-backend flower > ./logs/celery_flower.log 2>&1
 - 暂停
 
 ### 3.5 排查平台
-- [排查平台一期的实现和使用](https://jwzg.feishu.cn/docx/VvuGdkV3NocTWlxCYxgcrIfsnrf)
-- [接口文档](https://jwzg.feishu.cn/docx/X4PLd0VVnoLjpVxgnZcc42UVnp2)
+- [排查平台一期的实现和使用]()
+- [接口文档]()
 
 ### 3.6 日报
 - 暂停
 
 ## 四. 常用能力接入
 ##### 1. 定时任务
-- [django-apscheduler](https://pypi.org/project/django-apscheduler/)
-- [django-celery-beat](https://github.com/celery/django-celery-beat)
+- [django-apscheduler]()
+- [django-celery-beat]()
 
 ##### 2. 异步任务
 - celery
-  - 中间件: 182.92.237.159/redis
-  - [文档](https://docs.celeryq.dev/en/latest/index.html)
+  - 中间件: xxxxxx/redis
+  - [文档]()
 
 ##### 3. 日志
-- [logging](https://docs.python.org/zh-cn/3/library/logging.html), logger如下
+- [logging](), logger如下
 ```python
     'loggers': {
         'mglog': {

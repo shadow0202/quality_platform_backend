@@ -10,8 +10,8 @@ class FeishuApiTools:
     def __init__(self):
         self.base_url = "https://open.feishu.cn/open-apis/"
         self.headers = {"Content-Type": "application/json"}
-        self.app_id = "cli_a163bb8b8e38900e"
-        self.app_secret = "8cZ56vcNOskdnXVrnxPUpdvfMlCbek56"
+        self.app_id = "xxxxxxxxx"
+        self.app_secret = "xxxxxxxxxxxxxxx"
 
         # 获取企业飞书token
         token_url_path = "auth/v3/tenant_access_token/internal"

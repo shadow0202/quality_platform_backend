@@ -11,13 +11,13 @@ os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'quality_platform_backend.settin
 # 为我们的项目myproject创建一个Celery实例。这里不指定broker容易出现错误。
 CURRENT_ENV = os.getenv('QUALITY_PLATFORM_ENV')
 if CURRENT_ENV == 'prod':
-    app = Celery('quality_platform_backend', broker='redis://:Password123@redis@127.0.0.1:6379/1')
+    app = Celery('quality_platform_backend', broker='redis://:xxxxx@xxx@127.0.0.1:6379/1')
     print("当前环境：PROD")
 elif CURRENT_ENV == 'dev':
-    app = Celery('quality_platform_backend', broker='redis://:Password123@redis@127.0.0.1:6379/2')
+    app = Celery('quality_platform_backend', broker='redis://:xxxx@xxxxx@127.0.0.1:6379/2')
     print("当前环境：DEV")
 else:
-    app = Celery('quality_platform_backend', broker='redis://:Password123@redis@127.0.0.1:6379/*')
+    app = Celery('quality_platform_backend', broker='redis://:xxxxx@xxxxx@127.0.0.1:6379/*')
     print("当前环境：LOCAL")
 
 

@@ -33,8 +33,8 @@ def localToUTC(time="2024-04-19+11:30:31"):
 class ESLog:
     def __init__(self, task_id, task_type):
         self.__elasticsearch = Elasticsearch(
-            ["http://es-cn-nif1wc9fr00179kpy.elasticsearch.aliyuncs.com:9200"],
-            http_auth=('wangbingqi', 'wangbingqi_086')
+            ["xxxxxxxxxxxxxxxxxxxxxxxxxx"],
+            http_auth=('xxxxx', 'xxxxxxxxxxxxxxx')
         )
 
         if task_type == "changeset":

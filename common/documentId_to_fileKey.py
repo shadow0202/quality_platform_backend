@@ -16,9 +16,9 @@ class DocumentIdToFileKey:
     def __init__(self, documentId, env):
         self.documentId = documentId
         if env == "0":
-            self.url = "https://toolchain.mastergo.com/filekey/%s" % self.documentId
+            self.url = "xxxxxx" % self.documentId
         else:
-            self.url = "https://toolchain-dev.mastergo.com/filekey/%s" % self.documentId
+            self.url = "xxxxxx" % self.documentId
         logpath = os.path.join(CELERY_LOGPATH, "docId_to_fileKey")
         loggername = setup_logger(logpath)
         self.logger = logging.getLogger(loggername)

@@ -9,10 +9,10 @@ class MysqldbHelper:
     def __init__(self, database):
         try:
             self.con = pymysql.connect(
-                host='182.92.237.159',
+                host='xxxxxxxxxx',
                 port=3306,
                 user='root',
-                password='Password123@mysql',
+                password='xxxxxx@xxxxxx',
                 database=database,
                 charset='utf8'
             )

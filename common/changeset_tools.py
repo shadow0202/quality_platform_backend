@@ -16,9 +16,9 @@ CELERY_LOGPATH = os.path.join(BASE_DIR, 'trouble_shoot', 'celerylogs')
 class ChangeSet:
     def __init__(self, task_id, env):
         if env == "0":
-            self.base_url = "https://toolchain.mastergo.com/query"
+            self.base_url = "xxxxxx"
         else:
-            self.base_url = "https://toolchain-dev.mastergo.com/query"
+            self.base_url = "xxxxxx"
 
         logpath = os.path.join(CELERY_LOGPATH, "fetch_changeset")
         loggername = setup_logger(logpath)

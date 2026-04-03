@@ -7,16 +7,16 @@ ALLOWED_HOSTS = ['*']
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'eval_platform',
-        'USER': 'root',
-        'PASSWORD': 'Password123@mysql',
+        'NAME': 'xxxxx',
+        'USER': 'xxxxx',
+        'PASSWORD': 'xxxxxx@xxxxx',
         'HOST': 'localhost',
         'PORT': '3306',
     }
 }
 
 # celery
-CELERY_BROKER_URL = 'redis://:Password123@redis@127.0.0.1:6379/1'
+CELERY_BROKER_URL = 'redis://:xxxxxxx@redis@127.0.0.1:6379/1'
 TIME_ZONE = 'Asia/Shanghai'
 CELERY_TIMEZONE = TIME_ZONE
 CELERY_TASK_TRACK_STARTED = True

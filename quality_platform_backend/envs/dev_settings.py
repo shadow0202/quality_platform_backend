@@ -9,14 +9,14 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'eval_platform_dev',
         'USER': 'root',
-        'PASSWORD': 'Password123@mysql',
+        'PASSWORD': 'xxxxxx@mysql',
         'HOST': 'localhost',
         'PORT': '3306',
     }
 }
 
 # celery
-CELERY_BROKER_URL = 'redis://:Password123@redis@127.0.0.1:6379/2'
+CELERY_BROKER_URL = 'redis://:xxxxxx@redis@127.0.0.1:6379/2'
 TIME_ZONE = 'Asia/Shanghai'
 CELERY_TIMEZONE = TIME_ZONE
 CELERY_TASK_TRACK_STARTED = True

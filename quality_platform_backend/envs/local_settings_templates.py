@@ -18,7 +18,7 @@ ALLOWED_HOSTS = ['*']
 
 # celery
 """必填项"""
-# CELERY_BROKER_URL = 'redis://:Password123@redis@127.0.0.1:6379/*'
+# CELERY_BROKER_URL = 'redis://:xxxxxxxx@redis@127.0.0.1:6379/*'
 
 TIME_ZONE = 'Asia/Shanghai'
 CELERY_TIMEZONE = TIME_ZONE

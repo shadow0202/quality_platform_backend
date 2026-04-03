@@ -74,9 +74,9 @@ CORS_ALLOW_ALL_ORIGINS = True
 CORS_ORIGIN_WHITELIST = (
     'https://127.0.0.1:8006',
     'https://0.0.0.0:8006',
-    'https://172.17.2.100:8006',
-    'https://182.92.237.159:8006',
-    'https://qa.mastergo.com:8006',
+    'xxxxxxx:8006',
+    'xxxxxx:8006',
+    'xxxxxx:8006',
 )
 CORS_ALLOW_METHODS = (
     'DELETE',
